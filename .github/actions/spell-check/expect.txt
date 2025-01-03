@@ -48,6 +48,7 @@ APeriod
 apidl
 APIENTRY
 APIIs
+apng
 Apm
 APPBARDATA
 appdata
@@ -166,6 +167,7 @@ ceq
 certlm
 certmgr
 cfp
+CEscaped
 cguid
 CHANGECBCHAIN
 changecursor
@@ -704,6 +706,7 @@ jpnime
 Jsons
 jsonval
 junja
+jxl
 jxr
 keybd
 KEYBDDATA
@@ -1108,6 +1111,8 @@ PINDIR
 pinfo
 pinvoke
 pipename
+pjp
+pjpeg
 PKBDLLHOOKSTRUCT
 plib
 ploc
@@ -1134,6 +1139,7 @@ pprm
 pproc
 ppshv
 ppsi
+ppsia
 ppsid
 ppsrm
 ppsrree
@@ -1281,6 +1287,7 @@ rgbs
 rgelt
 rgf
 rgn
+rgpidl
 rgs
 RIDEV
 RIGHTSCROLLBAR
@@ -1608,6 +1615,7 @@ uncompilable
 UNCPRIORITY
 UNDNAME
 UNICODETEXT
+uninstaller
 uninstantiated
 uniquifier
 Uniquifies
@@ -1700,6 +1708,7 @@ vswhere
 Vtbl
 WANTMAPPINGHANDLE
 WANTPALM
+Wagnerp
 wbem
 WBounds
 Wca
