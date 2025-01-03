@@ -532,6 +532,7 @@ guiddef
 GUITHREADINFO
 GValue
 gwl
+GWL
 GWLP
 hangeul
 Hanzi
